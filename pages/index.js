@@ -190,6 +190,17 @@ const Anasayfa = () => {
             <div className="block-title-all"><Link href="/tum-haberler">Tüm Haberler</Link></div>
           </div>
          
+          <Link href="/haberler/2026-11-26-haber" legacyBehavior>
+          <div className="main-block-subtitle">
+            <div className="block-subtitle-date">
+              <div className="date-day">26</div>
+              <div className="date-month">Kasım</div>
+              <div className="date-year">2026</div>
+            </div>
+            <div className="block-subtitle-text">Webinar XVII: Sınav Sorusundan Program Çıktısına: Ölçme Sonuçlarını Kanıta Dönüştürmek</div>
+          </div>
+          </Link>
+
           <Link href="/haberler/2026-11-14-haber" legacyBehavior>
           <div className="main-block-subtitle">
             <div className="block-subtitle-date">
