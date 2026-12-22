@@ -168,11 +168,11 @@ const Belgeler = () => (
               <tbody>
                 <tr>
                   <th scope="row" width="10px">1</th>
-                  <td>HEPDAK Öğrenci Değerlendirici Kılavuzu <Link href="doc/b19_v6.pdf">Sürüm 6.0</Link></td>
+                  <td>HEPDAK Öğrenci Değerlendirici Kılavuzu <strong>Sürüm 6.0</strong> (<Link href="doc/b19_v6.pdf">PDF</Link> | <Link href="doc/b19_v6.docx">Word</Link>)</td>
                 </tr>
                 <tr>
                   <th scope="row">2</th>
-                  <td>HEPDAK Öğrenci Değerlendirici Raporu - <Link href="doc/b12_v6.pdf">Sürüm 6.0</Link> - <a data-toggle="collapse" href="#d02" role="button" aria-expanded="false" aria-controls="d02">↓</a>
+                  <td>HEPDAK Öğrenci Değerlendirici Raporu - <strong>Sürüm 6.0</strong> (<Link href="doc/b12_v6.pdf">PDF</Link> | <Link href="doc/b12_v6.docx">Word</Link>) - <a data-toggle="collapse" href="#d02" role="button" aria-expanded="false" aria-controls="d02">↓</a>
                     <div className="collapse" id="d02">
                       <p>- <strong>Sürüm 4.0</strong> (<Link href="doc/b12_v4.pdf">PDF</Link> | <Link href="doc/b12_v4.doc">Word</Link>)<br/>- <strong>Sürüm 3.0</strong> (<Link href="doc/b12_v3.pdf">PDF</Link> | <Link href="doc/b12_v3.doc">Word</Link>)<br/>- <strong>Sürüm 2.0</strong> (<Link href="doc/b12_v2.pdf">PDF</Link> | <Link href="doc/b12_v2.doc">Word</Link>)<br/>- <Link href="doc/b6_v1.pdf">Sürüm 1.0</Link></p>
                     </div>
