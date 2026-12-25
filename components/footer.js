@@ -10,7 +10,7 @@ const Footer = () => (
 		<div className="col-sm-12 col-md-3 footer-item">
 			<div className="footer-logo">
 				
-				<Link href="/"><img className="footer-img" src="img/hepdak-logo-white.png" title="HEPDAK"></img></Link>
+				<Link href="/"><img className="footer-img" src="img/logo/hepdak-logo-white.png" title="HEPDAK"></img></Link>
 				<div className="footer-info-item"> 
 					<div className="footer-info-icon"><FontAwesomeIcon className="footer-icon" icon={faPhone}/></div>
 					<div className="footer-info-color"><Link href="tel:+90-553-986-4302">+90 (553) 986 43 02</Link></div>
